@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İstanbul'un Fethi</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2E4053;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2E4053;
+        }
+        h2 {
+            margin-top: 30px;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+            margin: 20px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ddd;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>İstanbul'un Fethi (1453)</h1>
+    </header>
+    <main>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Fatih_Sultan_Mehmet.jpg" alt="Fatih Sultan Mehmet">
+        
+        <h2>Giriş</h2>
+        <p>İstanbul'un fethi, 29 Mayıs 1453 tarihinde Osmanlı Sultanı II. Mehmet tarafından gerçekleştirilen, dünya tarihinin dönüm noktalarından biridir. Bu olay, Orta Çağ'ın sona ermesini ve Yeni Çağ'ın başlamasını simgeler. Fetih, Osmanlı Devleti’nin güçlenmesini sağladığı gibi, Avrupa ve Asya arasındaki stratejik ticaret yollarının kontrolünü de Osmanlı’ya kazandırmıştır.</p>
+        
+        <h2>Fetih Öncesi Durum</h2>
+        <p>1453 yılına gelindiğinde İstanbul, Bizans İmparatorluğu'nun başkenti olarak önemli bir konumdaydı. Şehir, güçlü surları ve stratejik konumuyla dikkat çekiyordu. Osmanlı Devleti, İstanbul'u ele geçirerek hem Doğu ile Batı arasındaki ticareti kontrol etmek hem de Osmanlı topraklarını güçlendirmek istiyordu. II. Mehmet, genç yaşına rağmen büyük bir ordu ve gelişmiş kuşatma teknikleri ile fetih hazırlıklarına başladı.</p>
+        
+        <h2>Kuşatma ve Fetih</h2>
+        <p>6 Nisan 1453 tarihinde Osmanlı ordusu İstanbul’u kuşattı. Kuşatma süresince toplar, mancınıklar ve çeşitli kuşatma araçları kullanıldı. Bizans surları uzun yıllardır savunma amacıyla güçlendirilmiş olsa da Osmanlılar kararlı bir şekilde saldırılarını sürdürdü. 29 Mayıs 1453 sabahı, Osmanlı askerleri surları aşmayı başardı ve şehir resmen Osmanlı topraklarına katıldı. Fatih Sultan Mehmet, fetih sonrası İstanbul’u yeni başkent ilan etti.</p>
+        
+        <h2>Fetih Sonrası Etkiler</h2>
+        <p>İstanbul’un fethi, Osmanlı Devleti’nin siyasi ve ekonomik gücünü büyük ölçüde artırdı. Şehir, imparatorluğun kültürel ve idari merkezi haline geldi. Avrupa’da ise Bizans’ın sona ermesi ve Doğu ile Batı arasındaki ticaret yollarının Osmanlı kontrolüne geçmesi büyük yankı uyandırdı. Bu fetih, askeri strateji, kuşatma teknikleri ve devlet yönetimi açısından tarih boyunca ders niteliğinde bir olay olarak kabul edilir.</p>
+        
+        <h2>Sonuç</h2>
+        <p>İstanbul'un fethi, dünya tarihinin en önemli olaylarından biridir. Osmanlı Devleti’ne güç ve prestij kazandırmış, Doğu ile Batı arasındaki dengeleri değiştirmiştir. Bugün İstanbul, bu büyük fetih sayesinde hem tarihî hem kültürel açıdan büyük bir mirasa sahiptir.</p>
+    </main>
+    <footer>
+        <p>© 2025 İstanbul'un Fethi Makale Sitesi</p>
+    </footer>
+</body>
+</html>
